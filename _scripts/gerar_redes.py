@@ -589,10 +589,10 @@ def main():
         print(f"  QR {i['chave']}: {i['alvo']}")
 
     (SITE / "redes.html").write_text(pagina_redes(itens), encoding="utf-8", newline="\n")
-    for nome in ("index.html", "capital-humano.html", "investimentos.html"):
+    for nome in ("index.html", "capital-humano.html", "investimentos.html", "parcerias.html"):
         aplica_rodape(SITE / nome)
         aplica_topo(SITE / nome)
-    print("  redes.html, rodapés e ícones do topo das 3 páginas")
+    print("  redes.html, rodapés e ícones do topo das 4 páginas")
 
     if not sem_pdf:
         h = SAIDA_E / "CIPER-QR-redes-A4-v1.html"

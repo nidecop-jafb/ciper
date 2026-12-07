@@ -7,6 +7,7 @@ Site estático (abre com dois cliques em `index.html`; não precisa de servidor)
 | `index.html` | Página institucional: o CIPER, o CIPER no IFMG (`#ifmg`), pilares, projeto, vídeo, governança, roteiro, reuniões, documentos (só a marca) e áudios (`#audios`: 2 áudios do roteiro "O CIPER no IFMG", desde 20/11/2026) |
 | `capital-humano.html` | Banco de Capital Humano: busca, filtros, exportação e ficha de adesão |
 | `investimentos.html` | Apresentação para investidores (4 blocos + resumo em inglês) e falas sobre investimento com link no tempo (fonte: `PRJ-001G-CIPER-Mensagens/`) |
+| `parcerias.html` | Parcerias Estratégicas (desde 07/12/2026): UFOP, FG e PMOP com o papel de cada uma, frase do art. 4º do Regimento v2 e instâncias IPHAN/SPU. Aberta pelo selo **PE** da faixa da abertura do `index.html` (que substituiu o selo PT). Briefing: `PRE-site-ciper-abertura-e-parcerias-estrategicas-2026-12-07` |
 | `redes.html` | Redes do CIPER: QR Codes (Instagram, Facebook, Site), botões e guia para pôr o ícone na tela do celular. **Gerada** por `_scripts/gerar_redes.py` |
 | `r/{rede}/` | Mini-página instalável de cada rede (manifesto, service worker sem cache, ícones com selo). O ícone instalado abre o perfil. **Gerada** |
 | `assets/qr/` | QR Codes em PNG (1024 px) e SVG. Apontam para o site (`r/{rede}/`), não para a rede: o impresso continua valendo se a rede mudar |
