@@ -141,6 +141,7 @@ td.c,th.c{text-align:center}
 /* vídeo */
 .video-caixa{border-radius:16px;overflow:hidden;box-shadow:var(--sombra);background:#000}
 .video-caixa video{width:100%;aspect-ratio:16/9}
+#filme::cue{font:600 1rem/1.35 var(--sans);color:#fff;background:rgba(0,0,0,.55)}
 .abas{display:flex;gap:8px;margin:18px 0 12px}
 .abas button{border:1px solid rgba(255,255,255,.35);background:none;color:#fff;padding:8px 16px;border-radius:999px;font:600 .92rem var(--sans);cursor:pointer}
 .abas button.on{background:var(--ouro);border-color:var(--ouro);color:#1d1503}

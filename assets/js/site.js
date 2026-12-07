@@ -30,7 +30,15 @@
     b.addEventListener('click', function () {
       document.querySelectorAll('.abas button').forEach(function (x) { x.classList.remove('on'); });
       b.classList.add('on');
-      filme.pause(); filme.src = b.dataset.src; filme.load();
+      filme.pause();
+      // legenda só no vídeo em português (PRE-site-ciper-video-completo-legendado-2026-12-07)
+      filme.querySelectorAll('track').forEach(function (t) { t.remove(); });
+      if (b.dataset.legenda) {
+        var t = document.createElement('track');
+        t.kind = 'subtitles'; t.srclang = 'pt-BR'; t.label = 'Português'; t.src = b.dataset.legenda; t.default = true;
+        filme.appendChild(t);
+      }
+      filme.src = b.dataset.src; filme.load();
     });
   });
 
