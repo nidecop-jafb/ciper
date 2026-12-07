@@ -4,7 +4,7 @@ Site estático (abre com dois cliques em `index.html`; não precisa de servidor)
 
 | Arquivo | O que é |
 |---|---|
-| `index.html` | Página institucional: o CIPER, o CIPER no IFMG (`#ifmg`), pilares, projeto, vídeo, governança, roteiro, reuniões, documentos (só a marca) e áudios (`#audios`: 2 áudios do roteiro "O CIPER no IFMG", desde 20/11/2026) |
+| `index.html` | Página institucional: o CIPER, o CIPER no IFMG (`#ifmg`), pilares, projeto, vídeo (institucional + 3 vídeos curtos "Em 3 partes", desde 07/12/2026), governança, roteiro, reuniões, documentos (só a marca) e áudios (`#audios`: 2 áudios do roteiro "O CIPER no IFMG", desde 20/11/2026) |
 | `capital-humano.html` | Banco de Capital Humano: busca, filtros, exportação e ficha de adesão |
 | `investimentos.html` | Apresentação para investidores (4 blocos + resumo em inglês) e falas sobre investimento com link no tempo (fonte: `PRJ-001G-CIPER-Mensagens/`) |
 | ~~`parcerias.html`~~ | Fora do ar desde 07/12/2026 (o autor ocultou o selo PE no mesmo dia). Guardada na tag `v-parcerias-2026-12` e em `G:\CIPER\xx\2026-12-07_site-parcerias-oculta\`. A faixa da abertura tem só 2 selos (IFMG e OP); o site chama o CIPER de "Parque Tecnológico do IFMG em Ouro Preto", sem "Centro de Excelência" |
@@ -15,7 +15,7 @@ Site estático (abre com dois cliques em `index.html`; não precisa de servidor)
 | `audios/` | 2 áudios gerados no NotebookLM a partir do roteiro `PRJ-001A-CIPER-Concepção/roteiros-audio/CIPER-Roteiro-Audio-CIPER-no-IFMG-v1.md` (originais `PRJ-001A-CIPER-13-…` e `-14-…` em PRJ-001A; transcrições conferidas em `PRJ-001A/_transcricoes/`). **Gerados** por `_scripts/gerar_audios.py` (ffmpeg: AAC mono 64 kbps, `+faststart`). Os 4 áudios de 16/11 citavam a aliança e foram para `G:\CIPER\xx\2026-11-20_site-so-ifmg\audios\` (também na tag) |
 | `assets/docs/` | Fotos das capas dos cartões de documentos e de áudios (`foto-01…06.webp`; `foto-a05` e `foto-a06` para os áudios 1 e 2; `foto-a03` e `foto-a04` são dos áudios de 16/11, fora do ar; recortes de `assets/img/`). A capa é montada em HTML/CSS (foto + faixa verde com número e título curto). **Geradas** por `_scripts/gerar_capas_docs.py` (a lista `FOTOS` diz qual foto vai em cada cartão) |
 | `assets/icone/` | Ícone oficial (SVG, PNG 32–1024, `favicon.ico`) e logotipos horizontais |
-| `assets/video/` | Vídeo institucional em 720p (PT e EN) |
+| `assets/video/` | Vídeo institucional em 720p (PT e EN) e os 3 vídeos curtos legendados `ciper-curto-{1-ouro-preto,2-o-ciper,3-o-projeto}-720p.mp4` (cópias das versões leves de `PRJ-001B-CIPER-Videos/cortes/whatsapp/`; capas `assets/img/curto-*.webp`, mesmas cenas das capas dos reels) |
 | `dados/capital-humano.csv` | O banco **público** em planilha: só IFMG e pesquisadores colaboradores (lista `COLABORADORES` em `gerar_banco.py`). O banco completo (UFOP etc.) sai em `_fontes/completo/`, fora do git e do site |
 | `dados/adesoes.csv` | Fichas de adesão recebidas — uma linha por pessoa |
 | `_fontes/` | Cópia das páginas públicas usadas na coleta (09/11/2026) |
